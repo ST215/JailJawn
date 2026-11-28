@@ -6,6 +6,20 @@
   "description": "How many people the Philadelphia Department of Prisons held each day.",
   "items": [
     {
+      "id": "https://st215.github.io/JailJawn/#2026-11-27",
+      "url": "https://st215.github.io/JailJawn/#2026-11-27",
+      "title": "Friday, November 27, 2026: 3,065 people",
+      "content_text": "Total: 3,065 people (2,843 men, 222 women)\n+3 since the day before\n-593 compared with the same date a year earlier\nCurran-Fromhold Correctional Facility (CFCF): 1,404\nDetention Center (DC): 257\nDetention Center Public Health Services Wing (DC PHSW): 41\nPhiladelphia Industrial Correctional Center (PICC): 735\nRiverside Correctional Facility (RCF): 429\nHeld by other jurisdictions: 214\nNote: the published figures did not add up on this day.",
+      "date_published": "2026-11-27T00:00:00Z",
+      "_jailjawn": {
+        "census_date": "2026-11-27",
+        "total": 3065,
+        "captured": "2026-11-28T19:26:39+00:00",
+        "change_from_previous_day": 3,
+        "change_from_year_before": -593
+      }
+    },
+    {
       "id": "https://st215.github.io/JailJawn/#2026-11-26",
       "url": "https://st215.github.io/JailJawn/#2026-11-26",
       "title": "Thursday, November 26, 2026: 3,062 people",
@@ -409,20 +423,6 @@
         "captured": "2026-10-30T17:35:53+00:00",
         "change_from_previous_day": 9,
         "change_from_year_before": -547
-      }
-    },
-    {
-      "id": "https://st215.github.io/JailJawn/#2026-10-28",
-      "url": "https://st215.github.io/JailJawn/#2026-10-28",
-      "title": "Wednesday, October 28, 2026: 3,011 people",
-      "content_text": "Total: 3,011 people (2,787 men, 224 women)\n-30 since the day before\n-578 compared with the same date a year earlier\nCurran-Fromhold Correctional Facility (CFCF): 1,417\nDetention Center (DC): 283\nDetention Center Public Health Services Wing (DC PHSW): 42\nPhiladelphia Industrial Correctional Center (PICC): 698\nRiverside Correctional Facility (RCF): 392\nHeld by other jurisdictions: 179",
-      "date_published": "2026-10-28T00:00:00Z",
-      "_jailjawn": {
-        "census_date": "2026-10-28",
-        "total": 3011,
-        "captured": "2026-10-29T17:53:57+00:00",
-        "change_from_previous_day": -30,
-        "change_from_year_before": -578
       }
     }
   ]
