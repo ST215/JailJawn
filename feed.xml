@@ -4,9 +4,17 @@
   <link href="https://st215.github.io/JailJawn/"/>
   <link rel="self" href="https://st215.github.io/JailJawn/feed.xml"/>
   <id>https://st215.github.io/JailJawn/</id>
-  <updated>2026-12-01T00:48:48Z</updated>
+  <updated>2026-12-02T09:57:20Z</updated>
   <author><name>JailJawn</name></author>
   <subtitle>How many people the Philadelphia Department of Prisons held each day.</subtitle>
+  <entry>
+    <title>Monday, November 30, 2026: 3,072 people</title>
+    <link href="https://st215.github.io/JailJawn/#2026-11-30"/>
+    <id>https://st215.github.io/JailJawn/#2026-11-30</id>
+    <published>2026-11-30T00:00:00Z</published>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>Total: 3,072 people (2,852 men, 220 women). -44 since the day before. -617 compared with the same date a year earlier. Curran-Fromhold Correctional Facility (CFCF): 1,394. Detention Center (DC): 259. Detention Center Public Health Services Wing (DC PHSW): 41. Philadelphia Industrial Correctional Center (PICC): 758. Riverside Correctional Facility (RCF): 421. Held by other jurisdictions: 214. Note: the published figures did not add up on this day.</summary>
+  </entry>
   <entry>
     <title>Sunday, November 29, 2026: 3,116 people</title>
     <link href="https://st215.github.io/JailJawn/#2026-11-29"/>
@@ -238,13 +246,5 @@
     <published>2026-11-01T00:00:00Z</published>
     <updated>2026-11-01T00:00:00Z</updated>
     <summary>Total: 3,052 people (2,831 men, 221 women). +16 since the day before. -563 compared with the same date a year earlier. Curran-Fromhold Correctional Facility (CFCF): 1,423. Detention Center (DC): 273. Detention Center Public Health Services Wing (DC PHSW): 49. Philadelphia Industrial Correctional Center (PICC): 706. Riverside Correctional Facility (RCF): 421. Held by other jurisdictions: 180</summary>
-  </entry>
-  <entry>
-    <title>Saturday, October 31, 2026: 3,036 people</title>
-    <link href="https://st215.github.io/JailJawn/#2026-10-31"/>
-    <id>https://st215.github.io/JailJawn/#2026-10-31</id>
-    <published>2026-10-31T00:00:00Z</published>
-    <updated>2026-10-31T00:00:00Z</updated>
-    <summary>Total: 3,036 people (2,815 men, 221 women). +28 since the day before. -557 compared with the same date a year earlier. Curran-Fromhold Correctional Facility (CFCF): 1,422. Detention Center (DC): 274. Detention Center Public Health Services Wing (DC PHSW): 46. Philadelphia Industrial Correctional Center (PICC): 700. Riverside Correctional Facility (RCF): 411. Weekenders: 2. Held by other jurisdictions: 181</summary>
   </entry>
 </feed>
