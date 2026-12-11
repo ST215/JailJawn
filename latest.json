@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
-  "timestamp": "2026-12-10T02:07:00+00:00",
-  "scrape_date": "2026-12-10",
-  "census_date": "2026-12-08",
+  "timestamp": "2026-12-11T05:06:25+00:00",
+  "scrape_date": "2026-12-11",
+  "census_date": "2026-12-09",
   "source_url": "https://www.phila.gov/departments/philadelphia-department-of-prisons/daily-headcount-and-census/",
   "facilities": {
     "in_facility": [
       {
         "Facility": "Curran-Fromhold Correctional Facility (CFCF)",
-        "Adult males": 1410,
+        "Adult males": 1394,
         "Adult females": null,
         "Juvenile males": null,
         "Juvenile females": null
@@ -22,21 +22,21 @@
       },
       {
         "Facility": "Detention Center Public Health Services Wing (DC PHSW)",
-        "Adult males": 38,
-        "Adult females": 7,
+        "Adult males": 37,
+        "Adult females": 8,
         "Juvenile males": null,
         "Juvenile females": null
       },
       {
         "Facility": "Philadelphia Industrial Correctional Center (PICC)",
-        "Adult males": 524,
-        "Adult females": 204,
+        "Adult males": 526,
+        "Adult females": 207,
         "Juvenile males": null,
         "Juvenile females": null
       },
       {
         "Facility": "Riverside Correctional Facility (RCF)",
-        "Adult males": 424,
+        "Adult males": 428,
         "Adult females": null,
         "Juvenile males": null,
         "Juvenile females": null
@@ -64,8 +64,8 @@
       },
       {
         "Facility": "In facility headcount total",
-        "Adult males": 2661,
-        "Adult females": 211,
+        "Adult males": 2650,
+        "Adult females": 215,
         "Juvenile males": null,
         "Juvenile females": null
       }
@@ -79,14 +79,14 @@
         "Female furlough": null,
         "Male open ward": 2,
         "Female open ward": null,
-        "Male emergency trips": 1,
+        "Male emergency trips": null,
         "Female emergency trips": null
       },
       {
         "Facility": "Detention Center (DC)",
         "Male workers": null,
         "Female workers": null,
-        "Male furlough": null,
+        "Male furlough": 1,
         "Female furlough": null,
         "Male open ward": null,
         "Female open ward": null,
@@ -99,7 +99,7 @@
         "Female workers": null,
         "Male furlough": null,
         "Female furlough": null,
-        "Male open ward": null,
+        "Male open ward": 1,
         "Female open ward": null,
         "Male emergency trips": null,
         "Female emergency trips": null
@@ -113,7 +113,7 @@
         "Male open ward": null,
         "Female open ward": 3,
         "Male emergency trips": null,
-        "Female emergency trips": 2
+        "Female emergency trips": 1
       },
       {
         "Facility": "Riverside Correctional Facility (RCF)",
@@ -121,9 +121,9 @@
         "Female workers": null,
         "Male furlough": null,
         "Female furlough": null,
-        "Male open ward": null,
+        "Male open ward": 1,
         "Female open ward": null,
-        "Male emergency trips": 1,
+        "Male emergency trips": null,
         "Female emergency trips": null
       },
       {
@@ -163,44 +163,44 @@
         "Facility": "Temporarily not in facility total",
         "Male workers": null,
         "Female workers": null,
-        "Male furlough": null,
+        "Male furlough": 1,
         "Female furlough": null,
-        "Male open ward": 2,
+        "Male open ward": 4,
         "Female open ward": 3,
-        "Male emergency trips": 2,
-        "Female emergency trips": 2
+        "Male emergency trips": null,
+        "Female emergency trips": 1
       }
     ],
     "facility_totals": [
       {
         "Facility": "Curran-Fromhold Correctional Facility (CFCF)",
-        "Males": 1413,
+        "Males": 1396,
         "Females": null,
-        "Total": 1413
+        "Total": 1396
       },
       {
         "Facility": "Detention Center (DC)",
-        "Males": 265,
+        "Males": 266,
         "Females": null,
-        "Total": 265
+        "Total": 266
       },
       {
         "Facility": "Detention Center Public Health Services Wing (DC PHSW)",
         "Males": 38,
-        "Females": 7,
-        "Total": 45
+        "Females": 8,
+        "Total": 46
       },
       {
         "Facility": "Philadelphia Industrial Correctional Center (PICC)",
-        "Males": 524,
-        "Females": 209,
-        "Total": 733
+        "Males": 526,
+        "Females": 211,
+        "Total": 737
       },
       {
         "Facility": "Riverside Correctional Facility (RCF)",
-        "Males": 425,
+        "Males": 429,
         "Females": null,
-        "Total": 425
+        "Total": 429
       },
       {
         "Facility": "Riverside Correctional Facility Alternative and Special Detention Central Unit (RCF ASDCU)",
@@ -222,9 +222,9 @@
       },
       {
         "Facility": "In facility headcount and temporarily not in facility total",
-        "Males": 2665,
-        "Females": 216,
-        "Total": 2881
+        "Males": 2655,
+        "Females": 219,
+        "Total": 2874
       }
     ],
     "other_jurisdictions": [
@@ -268,9 +268,9 @@
     "total_population": [
       {
         "Category": "PDP in facility headcount and temporarily not in facility total",
-        "Males": 2665,
-        "Females": 216,
-        "Total": 2881
+        "Males": 2655,
+        "Females": 219,
+        "Total": 2874
       },
       {
         "Category": "Total PDP incarcerated people held in other jurisdictions",
@@ -280,9 +280,9 @@
       },
       {
         "Category": "Total",
-        "Males": 2862,
-        "Females": 225,
-        "Total": 3087
+        "Males": 2852,
+        "Females": 228,
+        "Total": 3080
       }
     ]
   },
@@ -290,8 +290,8 @@
     "sum_mismatch: other_jurisdictions: Males rows sum to 197, total row says 210",
     "sum_mismatch: other_jurisdictions: Females rows sum to 9, total row says 13",
     "sum_mismatch: other_jurisdictions: Total rows sum to 206, total row says 223",
-    "sum_mismatch: total_population: Males rows sum to 2875, total row says 2862",
-    "sum_mismatch: total_population: Females rows sum to 229, total row says 225",
-    "sum_mismatch: total_population: Total rows sum to 3104, total row says 3087"
+    "sum_mismatch: total_population: Males rows sum to 2865, total row says 2852",
+    "sum_mismatch: total_population: Females rows sum to 232, total row says 228",
+    "sum_mismatch: total_population: Total rows sum to 3097, total row says 3080"
   ]
 }
