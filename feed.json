@@ -6,6 +6,20 @@
   "description": "How many people the Philadelphia Department of Prisons held each day.",
   "items": [
     {
+      "id": "https://st215.github.io/JailJawn/#2026-12-13",
+      "url": "https://st215.github.io/JailJawn/#2026-12-13",
+      "title": "Sunday, December 13, 2026: 3,119 people",
+      "content_text": "Total: 3,119 people (2,897 men, 222 women)\n+21 since the day before\n-452 compared with the same date a year earlier\nCurran-Fromhold Correctional Facility (CFCF): 1,427\nDetention Center (DC): 276\nDetention Center Public Health Services Wing (DC PHSW): 50\nPhiladelphia Industrial Correctional Center (PICC): 736\nRiverside Correctional Facility (RCF): 426\nWeekenders: 1\nHeld by other jurisdictions: 220\nNote: the published figures did not add up on this day.",
+      "date_published": "2026-12-13T00:00:00Z",
+      "_jailjawn": {
+        "census_date": "2026-12-13",
+        "total": 3119,
+        "captured": "2026-12-15T09:18:46+00:00",
+        "change_from_previous_day": 21,
+        "change_from_year_before": -452
+      }
+    },
+    {
       "id": "https://st215.github.io/JailJawn/#2026-12-12",
       "url": "https://st215.github.io/JailJawn/#2026-12-12",
       "title": "Saturday, December 12, 2026: 3,098 people",
@@ -408,20 +422,6 @@
         "captured": "2026-11-15T18:21:23+00:00",
         "change_from_previous_day": 23,
         "change_from_year_before": -621
-      }
-    },
-    {
-      "id": "https://st215.github.io/JailJawn/#2026-11-13",
-      "url": "https://st215.github.io/JailJawn/#2026-11-13",
-      "title": "Friday, November 13, 2026: 3,053 people",
-      "content_text": "Total: 3,053 people (2,830 men, 223 women)\n-20 since the day before\n-603 compared with the same date a year earlier\nCurran-Fromhold Correctional Facility (CFCF): 1,382\nDetention Center (DC): 255\nDetention Center Public Health Services Wing (DC PHSW): 48\nPhiladelphia Industrial Correctional Center (PICC): 722\nRiverside Correctional Facility (RCF): 455\nWeekenders: 1\nHeld by other jurisdictions: 190",
-      "date_published": "2026-11-13T00:00:00Z",
-      "_jailjawn": {
-        "census_date": "2026-11-13",
-        "total": 3053,
-        "captured": "2026-11-14T17:33:19+00:00",
-        "change_from_previous_day": -20,
-        "change_from_year_before": -603
       }
     }
   ]
