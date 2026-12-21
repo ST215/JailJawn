@@ -6,6 +6,20 @@
   "description": "How many people the Philadelphia Department of Prisons held each day.",
   "items": [
     {
+      "id": "https://st215.github.io/JailJawn/#2026-12-20",
+      "url": "https://st215.github.io/JailJawn/#2026-12-20",
+      "title": "Sunday, December 20, 2026: 3,067 people",
+      "content_text": "Total: 3,067 people (2,837 men, 230 women)\n+32 since the day before\n-431 compared with the same date a year earlier\nCurran-Fromhold Correctional Facility (CFCF): 1,391\nDetention Center (DC): 272\nDetention Center Public Health Services Wing (DC PHSW): 46\nPhiladelphia Industrial Correctional Center (PICC): 726\nRiverside Correctional Facility (RCF): 427\nHeld by other jurisdictions: 225\nNote: the published figures did not add up on this day.",
+      "date_published": "2026-12-20T00:00:00Z",
+      "_jailjawn": {
+        "census_date": "2026-12-20",
+        "total": 3067,
+        "captured": "2026-12-21T20:41:14+00:00",
+        "change_from_previous_day": 32,
+        "change_from_year_before": -431
+      }
+    },
+    {
       "id": "https://st215.github.io/JailJawn/#2026-12-19",
       "url": "https://st215.github.io/JailJawn/#2026-12-19",
       "title": "Saturday, December 19, 2026: 3,035 people",
@@ -408,20 +422,6 @@
         "captured": "2026-11-22T18:55:52+00:00",
         "change_from_previous_day": 38,
         "change_from_year_before": -557
-      }
-    },
-    {
-      "id": "https://st215.github.io/JailJawn/#2026-11-20",
-      "url": "https://st215.github.io/JailJawn/#2026-11-20",
-      "title": "Friday, November 20, 2026: 3,054 people",
-      "content_text": "Total: 3,054 people (2,835 men, 219 women)\n-14 since the day before\n-592 compared with the same date a year earlier\nCurran-Fromhold Correctional Facility (CFCF): 1,386\nDetention Center (DC): 256\nDetention Center Public Health Services Wing (DC PHSW): 40\nPhiladelphia Industrial Correctional Center (PICC): 735\nRiverside Correctional Facility (RCF): 443\nHeld by other jurisdictions: 206\nNote: the published figures did not add up on this day.",
-      "date_published": "2026-11-20T00:00:00Z",
-      "_jailjawn": {
-        "census_date": "2026-11-20",
-        "total": 3054,
-        "captured": "2026-11-21T18:33:38+00:00",
-        "change_from_previous_day": -14,
-        "change_from_year_before": -592
       }
     }
   ]
